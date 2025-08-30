@@ -1,0 +1,31 @@
+##############################################
+# AI Agent Project - Requirements
+# Backend: FastAPI  |  Frontend: Streamlit
+# AI Models via LangChain + LangGraph
+##############################################
+
+# ---------------- Core Framework ----------------
+fastapi             # Backend framework
+uvicorn[standard]   # ASGI server
+pydantic            # Data validation & settings mgmt
+streamlit           # Frontend simple UI
+
+# ---------------- LangChain + LangGraph ----------------
+langchain           # Core LangChain
+langchain-core      # LangChain core utils
+langchain-community # Community integrations
+langgraph           # LangGraph for AI agents
+
+# ---------------- Model Providers ----------------
+langchain-openai    # OpenAI wrapper
+langchain-groq      # Groq wrapper
+langchain-tavily    # Tavily search integration
+
+openai              # OpenAI official SDK
+groq                # Groq official SDK
+anthropic           # Anthropic (Claude)
+transformers        # HuggingFace models
+
+# ---------------- Utilities ----------------
+python-dotenv       # Load .env variables
+requests            # API calls
